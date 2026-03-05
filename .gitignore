@@ -1,0 +1,51 @@
+# Unity 生成文件
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Bb]uild/
+[Bb]uilds/
+[Uu]ser[Ss]ettings/
+
+# MemoryCaptures 可能包含敏感信息
+[Mm]emory[Cc]aptures/
+
+# Unity3D 自动生成的 VS/MD 解决方案和项目文件
+ExportedObj/
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# 本地嵌入的 uNode 包（体积大，可按需取消注释来追踪）
+# /Packages/com.maxygames.unode/
+
+# Unity Cache Server
+[Cc]ache/
+
+# uNode 生成数据（体积较大）
+uNode3Data/
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# JetBrains Rider
+.idea/
+*.sln.DotSettings
