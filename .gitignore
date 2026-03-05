@@ -49,3 +49,6 @@ Thumbs.db
 # JetBrains Rider
 .idea/
 *.sln.DotSettings
+
+# Claude Code 本地配置
+.claude/
